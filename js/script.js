@@ -1984,10 +1984,995 @@ const translations = {
   }
 };
 
+const englishTranslations = {
+  nav_about: 'About us',
+  nav_history: 'Company history',
+  nav_worldwide: 'Worldwide',
+  nav_news: 'News and Media',
+  nav_products: 'Products',
+  nav_career: 'Careers',
+  hero_title1: 'Our mission is your health',
+  hero_sub1: 'STADA helps improve quality of life through innovation and trusted healthcare solutions.',
+  hero_title2: 'A leading manufacturer of pharmaceutical products',
+  hero_sub2: 'More than 130 years of experience and an international presence in over 100 countries worldwide.',
+  hero_title3: 'A partner people trust',
+  hero_sub3: 'We offer accessible generics, consumer healthcare brands, and specialty medicines.',
+  hero_metric_years: 'years of experience',
+  hero_metric_countries: 'countries of presence',
+  hero_metric_employees: 'employees worldwide',
+  hero_media_caption: 'Pharmaceutical quality people trust every day',
+  hero_caption_office: 'STADA in Kazakhstan: closer to patients and partners',
+  hero_caption_scientists: 'Quality and safety at every production stage',
+  hero_caption_awards: 'ESG awards and recognition for STADA sustainability',
+  hero_caption_logo: '130 years of STADA experience in caring for people health',
+  about_heading: 'About STADA',
+  about_par1: 'STADA is a leading manufacturer of high-quality pharmaceutical products. With a history of more than 130 years rooted in pharmacy practice, we are a reliable and trusted partner.',
+  about_par2: 'The company focuses on consumer healthcare products, generics, and specialty medicines. Today STADA is present in more than 100 countries and provides over 11,600 jobs.',
+  about_list1: 'Accessibility: our generics help make healthcare available to more people.',
+  about_list2: 'Innovation: we invest in research and development to improve quality of life.',
+  about_list3: 'Reliability: we aim to be a partner patients and healthcare professionals can trust.',
+  stats_sales: '4,059 million euros in group sales in 2024',
+  stats_employees: '> 11,600 employees worldwide',
+  stats_countries: '> 100 countries of presence',
+  hero_text1: 'CapVest acquires a majority stake in STADA from Bain Capital and Cinven',
+  hero_text2: 'STADA continued its growth path in 2024 with strong sales and profit performance.',
+  hero_text3: 'In Kazakhstan, trust in doctors is high, while prevention remains an important focus.',
+  news_section_lead: 'Key STADA news, media updates, and product stories in one dynamic section.',
+  news_1_text: 'The transaction opens a new stage for the group and supports STADA long-term international strategy.',
+  news_2_text: 'The company continues to show sustainable sales and profit growth ahead of market dynamics.',
+  news_3_text: 'Research highlights the importance of prevention, accessible information, and trusted dialogue with healthcare professionals.',
+  news_4_title: 'STADA recognized as Top Employer Europe 2025',
+  news_4_text: 'The recognition reflects a culture of growth, care for employees, and development opportunities for STADA teams.',
+  news_5_title: 'The STADA portfolio combines strong consumer brands and generics',
+  news_5_text: 'The product line supports patient health across a range of therapeutic areas.',
+  news_6_title: 'Enterogermina supports digestive microflora',
+  news_6_text: 'The probiotic category remains an important part of STADA everyday healthcare solutions.',
+  news_7_title: 'Coldrex remains a recognizable brand during cold season',
+  news_7_text: 'Cold symptom relief products help patients maintain their usual daily rhythm.',
+  news_8_title: 'Vitrum Immunaktiv in focus for daily support',
+  news_8_text: 'Vitamin and mineral complexes complement a portfolio created for everyday wellbeing.',
+  cta_more: 'Learn more',
+  gallery_heading: 'Gallery',
+  products_heading: 'Our products',
+  hero_products_label: 'STADA portfolio',
+  hero_products_heading: 'Products for everyday healthcare',
+  hero_products_description: 'Explore STADA products available in Kazakhstan across key therapeutic categories.',
+  products_browse_catalog: 'Browse catalog',
+  products_catalog_label: 'Product catalog',
+  products_catalog_intro: 'Choose a category or open a product page to learn more about format, usage, and pharmacy availability.',
+  products_filter_all: 'All',
+  products_category_cold: 'Cold and flu',
+  products_category_immunity: 'Immunity',
+  products_category_digestive: 'Digestive health',
+  products_category_kids: 'For children',
+  products_category_cardio: 'Cardiology',
+  products_category_allergy: 'Allergy',
+  products_category_urology: 'Urology',
+  products_category_respiratory: 'Respiratory',
+  products_category_women: 'Gynecology',
+  products_metric_portfolio: 'products in the portfolio',
+  products_metric_areas: 'therapeutic areas',
+  products_partners_heading: 'Pharmacy partners',
+  products_partners_intro: 'Find STADA products through pharmacy partners in Kazakhstan.',
+  where_to_buy_heading: 'Where to buy',
+  pharmacy_label: 'Pharmacies',
+  benefits_heading: 'Benefits',
+  product_back: 'Back to products',
+  product_related: 'Related products',
+  product_related_label: 'Related products',
+  product_related_heading: 'Explore more STADA products',
+  product_related_intro: 'Continue exploring related products from the STADA portfolio.',
+  career_heading: 'Careers at STADA',
+  career_par1: 'Join a team focused on healthcare, quality, and long-term development.',
+  career_button: 'Explore careers',
+  career_fact1: 'International team',
+  career_fact2: 'Quality culture',
+  career_fact3: 'Development opportunities',
+  career_fact4: 'Healthcare focus',
+  career_fact5: 'Trusted employer',
+  footer_company_title: 'Company',
+  footer_products_title: 'Products',
+  footer_access_title: 'Access',
+  footer_brand_text: 'STADA Kazakhstan provides reliable healthcare products and supports access to trusted medicines.',
+  footer_trust_years: '130+ years',
+  footer_trust_countries: '100+ countries',
+  footer_warning_title: 'Important',
+  footer_warning_text: 'Information on this website does not replace professional medical advice. Read the instructions and consult a specialist before use.',
+  footer_rights: 'All rights reserved.',
+  footer_back_top: 'Back to top',
+  footer_global_link: 'Worldwide',
+  worldwide_page_title: 'STADA - Worldwide',
+  worldwide_eyebrow: 'STADA global presence',
+  worldwide_heading: 'Worldwide',
+  worldwide_subtitle: 'Global presence. Local expertise.',
+  worldwide_lead: 'STADA operates internationally and provides access to trusted healthcare products across many markets.',
+  worldwide_stat_countries: 'countries with STADA products',
+  worldwide_stat_markets: 'featured markets',
+  worldwide_stat_standard: 'shared healthcare standard',
+  worldwide_overview_eyebrow: 'Interactive country overview',
+  worldwide_overview_heading: 'Global presence',
+  worldwide_overview_intro: 'Country profiles combine local office details, contacts, and official website links in one focused overview.',
+  worldwide_country_label: 'Country overview',
+  worldwide_country_search: 'Search country',
+  worldwide_globe_label: 'Interactive STADA globe',
+  worldwide_globe_topline: 'COBE WebGL globe',
+  worldwide_globe_fallback_title: 'Global map',
+  worldwide_globe_fallback_text: 'Use the country overview to select a STADA market.',
+  worldwide_globe_hint_regions: 'Regional offices',
+  worldwide_globe_hint_markets: 'Official STADA markets'
+};
+
+translations.en = englishTranslations;
+translations.ru.nav_worldwide = 'Наши филиалы';
+translations.kz.nav_worldwide = 'Біздің филиалдарымыз';
+translations.ru.products_category_women = 'Гинекология';
+translations.en.products_category_women = 'Gynecology';
+translations.kz.products_category_women = 'Гинекология';
+translations.ru.pharmacy_label = 'Аптеки';
+translations.en.pharmacy_label = 'Pharmacies';
+translations.kz.pharmacy_label = 'Дәріханалар';
+translations.ru.footer_global_link = translations.ru.nav_worldwide;
+translations.kz.footer_global_link = translations.kz.nav_worldwide;
+Object.assign(translations.ru, {
+  worldwide_page_title: 'STADA - Наши филиалы',
+  worldwide_eyebrow: 'Глобальное присутствие STADA',
+  worldwide_heading: 'Наши филиалы',
+  worldwide_subtitle: 'Глобальное присутствие. Локальная экспертиза.',
+  worldwide_lead: 'STADA работает на международных рынках и помогает обеспечивать доступ к надежным продуктам для здоровья.',
+  worldwide_stat_countries: 'стран с продуктами STADA',
+  worldwide_stat_markets: 'ключевых рынков',
+  worldwide_stat_standard: 'единый стандарт заботы о здоровье',
+  worldwide_overview_eyebrow: 'Интерактивный обзор стран',
+  worldwide_overview_heading: 'Глобальное присутствие',
+  worldwide_overview_intro: 'Профили стран объединяют данные локальных офисов, контакты и ссылки на официальные сайты.',
+  worldwide_country_label: 'Обзор стран',
+  worldwide_country_search: 'Поиск страны',
+  worldwide_globe_label: 'Интерактивный глобус STADA',
+  worldwide_globe_topline: 'COBE WebGL глобус',
+  worldwide_globe_fallback_title: 'Глобальная карта',
+  worldwide_globe_fallback_text: 'Выберите рынок STADA в обзоре стран.',
+  worldwide_globe_hint_regions: 'Региональные офисы',
+  worldwide_globe_hint_markets: 'Официальные рынки STADA'
+});
+Object.assign(translations.kz, {
+  worldwide_page_title: 'STADA - Біздің филиалдарымыз',
+  worldwide_eyebrow: 'STADA жаһандық қатысуы',
+  worldwide_heading: 'Біздің филиалдарымыз',
+  worldwide_subtitle: 'Жаһандық қатысу. Жергілікті сараптама.',
+  worldwide_lead: 'STADA халықаралық нарықтарда жұмыс істейді және сенімді денсаулық сақтау өнімдеріне қолжетімділікті қолдайды.',
+  worldwide_stat_countries: 'STADA өнімдері бар ел',
+  worldwide_stat_markets: 'негізгі нарық',
+  worldwide_stat_standard: 'денсаулыққа қамқорлықтың ортақ стандарты',
+  worldwide_overview_eyebrow: 'Елдерге интерактивті шолу',
+  worldwide_overview_heading: 'Жаһандық қатысу',
+  worldwide_overview_intro: 'Ел профильдері жергілікті кеңсе деректерін, байланыстарды және ресми сайт сілтемелерін біріктіреді.',
+  worldwide_country_label: 'Елдерге шолу',
+  worldwide_country_search: 'Елді іздеу',
+  worldwide_globe_label: 'STADA интерактивті глобусы',
+  worldwide_globe_topline: 'COBE WebGL глобусы',
+  worldwide_globe_fallback_title: 'Жаһандық карта',
+  worldwide_globe_fallback_text: 'STADA нарығын елдер шолуынан таңдаңыз.',
+  worldwide_globe_hint_regions: 'Аймақтық кеңселер',
+  worldwide_globe_hint_markets: 'STADA ресми нарықтары'
+});
+
+/* History page localization */
+Object.assign(translations.ru, {
+  "history_page_title": "STADA - История компании",
+  "history_hero_eyebrow": "STADA 1895-2022",
+  "history_hero_heading": "История компании",
+  "history_hero_lead": "Более 130 лет STADA развивается от объединения дальновидных фармацевтов до международной фармацевтической группы, сохраняя фокус на качестве, доступности и заботе о здоровье людей.",
+  "history_hero_timeline_cta": "Смотреть хронологию",
+  "history_hero_source_cta": "Источник STADA",
+  "history_hero_visual_label": "Историческая витрина аптеки STADA",
+  "history_hero_badge_value": "130+",
+  "history_hero_badge_label": "лет качества",
+  "history_summary_label": "Ключевые этапы STADA",
+  "history_summary_1895_year": "1895",
+  "history_summary_1895_title": "Аптечные корни",
+  "history_summary_1895_text": "Фармацевты объединяются, чтобы производить препараты по единым стандартам, в одинаковой упаковке и по единой цене.",
+  "history_summary_1975_year": "1975",
+  "history_summary_1975_title": "Поворот к дженерикам",
+  "history_summary_1975_text": "STADA расширяет продуктовую линию дженериками и закладывает основу будущего международного роста.",
+  "history_summary_1997_year": "1997",
+  "history_summary_1997_title": "Выход на биржу",
+  "history_summary_1997_text": "Акции STADA впервые допускаются к официальным торгам на биржах Франкфурта и Дюссельдорфа.",
+  "history_summary_2022_year": "2022",
+  "history_summary_2022_title": "Устойчивый рост",
+  "history_summary_2022_text": "Компания расширяет производство, Specialty-направление, биосимиляры и публикует первый глобальный отчет об устойчивом развитии.",
+  "history_periods_label": "Периоды истории",
+  "history_timeline_eyebrow": "Путешествие во времени",
+  "history_timeline_heading": "Путь STADA через поколения",
+  "history_timeline_intro": "Хронология основана на материалах глобального сайта STADA и адаптирована для страницы STADA Kazakhstan.",
+  "history_period_1895_range": "1895-1933",
+  "history_period_1895_title": "Рождение идеи единого стандарта",
+  "history_period_1895_text": "Фармацевты объединяются, чтобы добиться большего вместе: препараты производятся по одинаковым правилам, упаковываются единообразно и продаются по единой цене.",
+  "history_period_1933_range": "1933-1948",
+  "history_period_1933_title": "STADA как ассоциативный знак",
+  "history_period_1933_text": "После Второй мировой войны STADA становится ассоциативной торговой маркой, а бизнес перезапускается через две кооперативные структуры - Север и Юг.",
+  "history_period_1948_range": "1948-1961",
+  "history_period_1948_title": "Переход к производственной компании",
+  "history_period_1948_text": "Две послевоенные кооперативные организации объединяются, а площадка в Бад-Фильбеле/Дортельвайле становится основой для будущего промышленного роста.",
+  "history_period_1961_range": "1961-1975",
+  "history_period_1961_title": "Основа современной индустриальной компании",
+  "history_period_1961_text": "STADA начинает оптовую торговлю собственными препаратами, меняет правовую форму и сохраняет тесную связь с фармацевтами.",
+  "history_period_1975_range": "1975-1993",
+  "history_period_1975_title": "Дженерики и первые международные шаги",
+  "history_period_1975_text": "Решение развивать дженерики становится ключевым: компания перестраивается, быстро растет и выходит на зарубежные рынки.",
+  "history_period_1993_range": "1993-2000",
+  "history_period_1993_title": "Глобальный игрок и биржевая история",
+  "history_period_1993_text": "К 100-летию бизнес активно растет, STADA входит в топ-10 немецкой отрасли по продажам и продолжает международную экспансию.",
+  "history_period_2000_range": "2000-2005",
+  "history_period_2000_title": "Индексы, биодженерики и Россия",
+  "history_period_2000_text": "STADA входит в MDAX и Euro Stoxx 600, начинает разработку биодженериков и усиливает международное присутствие, включая стратегический вход в Россию.",
+  "history_period_2005_range": "2005-2010",
+  "history_period_2005_title": "Hemofarm, биосимиляры и эффективность",
+  "history_period_2005_text": "Компания приобретает стратегически важный Hemofarm, запускает первый биосимиляр группы и размещает первый корпоративный bond.",
+  "history_period_2010_range": "2010-2015",
+  "history_period_2010_title": "Рост брендового портфеля",
+  "history_period_2010_text": "Компания активно приобретает брендовые продукты, завершает программу эффективности раньше срока и покупает британского OTC-производителя Thornton & Ross.",
+  "history_period_2016_range": "2016-2022",
+  "history_period_2016_title": "Новая культура роста и specialty-фокус",
+  "history_period_2016_text": "STADA усиливает международные брендовые продукты, биосимиляры, specialty-направление и устойчивое развитие.",
+  "history_event_1895_year": "1895",
+  "history_event_1895_title": "Начало истории STADA",
+  "history_event_1895_text": "14 марта 1895 года считается отправной точкой STADA: фармацевты в Берлине, Дрездене, Вюрцбурге, Дармштадте и других городах начинают совместно производить препараты.",
+  "history_event_1903_year": "1903",
+  "history_event_1903_title": "Регулирование аптечных препаратов",
+  "history_event_1903_text": "Немецкая ассоциация фармацевтов устанавливает правила самостоятельного производства фармацевтических специальностей: от выпуска и маркировки до упаковки и цены.",
+  "history_event_1908_year": "1908",
+  "history_event_1908_title": "Специализированная компания ассоциации",
+  "history_event_1908_text": "Создается специализированная компания Немецкой ассоциации фармацевтов, дающая участникам возможность выпускать препараты по идентичным требованиям.",
+  "history_event_1933_year": "1933",
+  "history_event_1933_title": "Новая организационная форма",
+  "history_event_1933_text": "После перехода ассоциации в профессиональное сообщество St.d.A специализированная компания становится отделом собственных препаратов Немецкой ассоциации фармацевтов.",
+  "history_event_1935_year": "1935",
+  "history_event_1935_title": "Появление марки STADA",
+  "history_event_1935_text": "Аббревиатура St.d.A превращается в зарегистрированный знак STADA и становится общим названием для аптечных препаратов, выпускаемых по стандартным формулам.",
+  "history_event_1938_year": "1938",
+  "history_event_1938_title": "Филиал в Мюнхене",
+  "history_event_1938_text": "STADA открывает филиал в Мюнхене. После бомбардировок 1944 года офисы переносят в Галле, но к концу войны работа прекращается.",
+  "history_event_1948_year": "1948",
+  "history_event_1948_title": "Перезапуск после войны",
+  "history_event_1948_text": "STADA заново создается в бывшей ФРГ как два кооператива: STADA North в Эссене и STADA South в Тюбингене, с фокусом на продуктах для самолечения.",
+  "history_event_1954_year": "1954",
+  "history_event_1954_title": "Единая компания",
+  "history_event_1954_text": "STADA North и STADA South объединяются в Stada, Standardpräparate Deutscher Apotheken eGmbH, компания переезжает во Франкфурт-на-Майне, а товарный знак STADA регистрируется.",
+  "history_event_1957_year": "1957",
+  "history_event_1957_title": "Площадка в Бад-Фильбеле",
+  "history_event_1957_text": "Компания приобретает помещения рядом с Франкфуртом, где постепенно формируется современная фармацевтическая производственная база.",
+  "history_event_1961_year": "1961",
+  "history_event_1961_title": "Централизованное производство",
+  "history_event_1961_text": "Представительное собрание решает, что препараты STADA могут производиться не только в аптеках, но и централизованно в Дортельвайле.",
+  "history_event_1970_year": "1970",
+  "history_event_1970_title": "Переход к акционерной модели",
+  "history_event_1970_text": "Кооператив становится корпорацией, чтобы привлекать больше капитала и устойчиво развиваться; на этом этапе акции доступны только фармацевтам.",
+  "history_event_1971_year": "1971",
+  "history_event_1971_title": "Новые компании группы",
+  "history_event_1971_text": "Создаются NIDDAPHARM GmbH и STADA-CHEMIE GmbH, также STADA приобретает UZARA-Werk GmbH.",
+  "history_event_1975_year": "1975",
+  "history_event_1975_title": "STADAPHARM и дженерики",
+  "history_event_1975_text": "STADA расширяет линейку дженериками, учреждает STADAPHARM GmbH, получает первые лицензии; одним из успешных продуктов становится Nifedipin STADA.",
+  "history_event_1986_year": "1986",
+  "history_event_1986_title": "Первые иностранные инвестиции",
+  "history_event_1986_text": "С приобретением швейцарской Helvepharm AG STADA впервые выходит за рубеж. Позже появляются STADA GmbH Austria, Eurogenerics SA в Бельгии и Centrafarm BV в Нидерландах.",
+  "history_event_1992_year": "1992",
+  "history_event_1992_title": "Старт в Азии",
+  "history_event_1992_text": "STADA начинает деятельность в Азии через STADA Pharmaceuticals (Asia) Ltd. в Гонконге.",
+  "history_event_1993_year": "1993",
+  "history_event_1993_title": "Акции для нефармацевтов",
+  "history_event_1993_text": "Впервые акционерами STADA могут стать не только фармацевты и сотрудники компании, но и другие инвесторы.",
+  "history_event_1995_year": "1995",
+  "history_event_1995_title": "Холдинговая структура",
+  "history_event_1995_text": "STADA реорганизуется в средний холдинг в Бад-Фильбеле; STADAPharm GmbH и STADA OTC Arzneimittel GmbH берут на себя ключевой маркетинг рецептурных и OTC-препаратов.",
+  "history_event_1996_year": "1996",
+  "history_event_1996_title": "ALIUD и новые рынки",
+  "history_event_1996_text": "STADA приобретает ALIUD PHARMA GmbH как вторую немецкую дженериковую линию и расширяется во Франции и Чехии.",
+  "history_event_1997_year": "1997",
+  "history_event_1997_title": "IPO",
+  "history_event_1997_text": "29 октября акции STADA впервые допускаются к официальной торговле на фондовых биржах Франкфурта и Дюссельдорфа.",
+  "history_event_1998_year": "1998",
+  "history_event_1998_title": "Расширение портфеля",
+  "history_event_1998_text": "Завершается IPO с именными акциями, STADA приобретает активы в Дании, Onkologika и пакет рецептурных брендов Fresenius.",
+  "history_event_1999_year": "1999",
+  "history_event_1999_title": "Таиланд, Испания, Италия",
+  "history_event_1999_text": "Международное развитие ускоряется: запускается STADA Asiatic Co. Inc. в Бангкоке, инвестиции в Ciclum Farma в Испании и EG S.p.A в Италии.",
+  "history_event_2000_year": "2000",
+  "history_event_2000_title": "Ирландия и дробление акций",
+  "history_event_2000_text": "STADA покупает Clonmel Healthcare Ltd., лидера ирландского рынка дженериков, и проводит дробление обыкновенных и привилегированных акций 1:10.",
+  "history_event_2001_year": "2001",
+  "history_event_2001_title": "Биодженерики и MDAX",
+  "history_event_2001_text": "Запускается разработка биодженериков, расширяется азиатский бизнес, преодолен рубеж выручки 500 млн евро, привилегированные акции конвертируются в обыкновенные, STADA включается в MDAX.",
+  "history_event_2002_year": "2002",
+  "history_event_2002_title": "США, Испания и EuroSTOXX 600",
+  "history_event_2002_text": "Компания выходит в США через STADA Inc., усиливает позиции в Испании и Италии, покупает локальные бренды и включается в индекс EuroSTOXX 600.",
+  "history_event_2003_year": "2003",
+  "history_event_2003_title": "Новые активы и образовательная инициатива",
+  "history_event_2003_text": "STADA инвестирует в New Pharmajani в Италии, вместе с Europa Fachhochschule Fresenius объявляет профессорскую кафедру health management, приобретает Schein Pharmaceuticals UK и брендовый пакет redinomedica.",
+  "history_event_2004_year": "2004",
+  "history_event_2004_title": "Nizhpharm",
+  "history_event_2004_text": "Проводится фактическое дробление акций 1:1, усиливается брендовый портфель в Италии, а покупка около 97,5% Nizhpharm становится важным шагом в России.",
+  "history_event_2005_year": "2005",
+  "history_event_2005_title": "Португалия, Китай и Mobilat",
+  "history_event_2005_text": "STADA приобретает Ciclum Farma в Португалии, 58% Beijing Center-Lab Pharmaceutical Company в Китае и пакет из 11 европейских брендов, включая Mobilat.",
+  "history_event_2006_year": "2006",
+  "history_event_2006_title": "Hemofarm",
+  "history_event_2006_text": "STADA выходит из бизнеса в США и приобретает сербскую Hemofarm A.D. в Вршаце.",
+  "history_event_2007_year": "2007",
+  "history_event_2007_title": "MAKIZ и Forum Bioscience",
+  "history_event_2007_text": "STADA усиливает присутствие в России через MAKIZ Group и приобретает британскую Forum Bioscience Holdings Ltd.",
+  "history_event_2008_year": "2008",
+  "history_event_2008_title": "Первый биосимиляр группы",
+  "history_event_2008_text": "Немецкая cell pharm представляет первый биосимиляр STADA для лечения анемии при хронической почечной недостаточности и химиотерапии; в Германии препарат продается как Silapo.",
+  "history_event_2010_year": "2010",
+  "history_event_2010_title": "Первый корпоративный bond",
+  "history_event_2010_text": "STADA успешно размещает первый корпоративный bond и запускает программу эффективности STADA - build the future.",
+  "history_event_2011_year": "2011",
+  "history_event_2011_title": "Cetraben и партнерство с Gedeon Richter",
+  "history_event_2011_text": "STADA приобретает Cetraben, начинает разработку двух биосимиляров с Gedeon Richter и покупает портфель Grünenthal для Восточной Европы и Ближнего Востока.",
+  "history_event_2012_year": "2012",
+  "history_event_2012_title": "Spirig и Австралия",
+  "history_event_2012_text": "Покупается портфель Grünenthal для рынков ЕС в Центральной Европе, приобретается швейцарская Spirig Pharma AG, создается дочерняя компания в Австралии, а в рамках программы эффективности продаются отдельные производственные площадки.",
+  "history_event_2013_year": "2013",
+  "history_event_2013_title": "STADA diagnostics и Thornton & Ross",
+  "history_event_2013_text": "STADA входит в персонализированную терапию, первой в Германии внедряет 2D-штрихкод, приобретает Thornton & Ross, создает IT shared service center в Сербии, лицензирует Grastofil, расширяется в Мьянме и размещает второй corporate bond.",
+  "history_event_2014_year": "2014",
+  "history_event_2014_title": "2 млрд евро продаж",
+  "history_event_2014_text": "Открывается логистический центр в Дубае, STADA впервые превышает отметку 2 млрд евро продаж, приобретает Aqualor для России и права на Flexitol для Великобритании и Ирландии.",
+  "history_event_2015_year": "2015",
+  "history_event_2015_title": "120-летие",
+  "history_event_2015_text": "STADA отмечает 120 лет, расширяет STADA Diagnostik быстрым тестом на Ebola, лицензирует Pegfilgrastim для Европы, приобретает SCIOTEC и аргентинскую Laboratorio Vannier, а сотрудничество с CROMA-PHARMA усиливает aesthetics-направление.",
+  "history_event_2016_year": "2016",
+  "history_event_2016_title": "Фокус на брендовые продукты",
+  "history_event_2016_text": "Начинается сфокусированная интернационализация успешных Branded Products.",
+  "history_event_2017_year": "2017",
+  "history_event_2017_title": "Bain Capital и Cinven",
+  "history_event_2017_text": "Успешно проходит добровольное публичное предложение о поглощении Bain Capital и Cinven; доля владения достигает примерно 65%.",
+  "history_event_2018_year": "2018",
+  "history_event_2018_title": "Ladival, Nizoral и новый CEO",
+  "history_event_2018_text": "STADA возвращает права на Ladival, приобретает EMEA-права на Nizoral, становится мажоритарным акционером BIOCEUTICALS, а Peter Goldschmidt становится CEO и запускает процесс корпоративной культуры; объявлен делистинг.",
+  "history_event_2019_year": "2019",
+  "history_event_2019_title": "Сильный портфель и ценности One STADA",
+  "history_event_2019_text": "Компания приобретает OTC-портфель GSK, запускает Movymia и Bortezomib STADA, начинает продажи Nizoral в EMEA, покупает Walmark, инвестирует в OTC-портфель Takeda в России/СНГ, заключает партнерство с Alvotech и приобретает бизнес Biopharma Ukraine.",
+  "history_event_2020_year": "2020",
+  "history_event_2020_title": "Alvotech и Lobsor",
+  "history_event_2020_text": "STADA заключает стратегическое партнерство с Alvotech по семи биосимилярам для Европы и приобретает Lobsor Pharmaceuticals вместе с правами на препарат для болезни Паркинсона.",
+  "history_event_2021_year": "2021",
+  "history_event_2021_title": "Sanofi, Calliditas и биосимиляры",
+  "history_event_2021_text": "Запускается новый продукт с современной помповой технологией для поздней стадии болезни Паркинсона, oncology-биосимиляр bevacizumab, приобретаются 16 consumer healthcare брендов Sanofi, а с Calliditas Therapeutics заключается партнерство по IgA-нефропатии в Европе.",
+  "history_event_2022_year": "2022",
+  "history_event_2022_title": "Производство, specialty и устойчивость",
+  "history_event_2022_text": "STADA расширяет производственную сеть объектом стоимостью более 50 млн евро в Румынии, запускает Kinpeygo, выводит высококонцентрированный adalimumab biosimilar в Европе, публикует первый глобальный Sustainability Report и входит в топ-10% самых устойчивых фармкомпаний.",
+  "history_period_nav_1895": "1895-1933",
+  "history_period_nav_1933": "1933-1948",
+  "history_period_nav_1948": "1948-1961",
+  "history_period_nav_1961": "1961-1975",
+  "history_period_nav_1975": "1975-1993",
+  "history_period_nav_1993": "1993-2000",
+  "history_period_nav_2000": "2000-2005",
+  "history_period_nav_2005": "2005-2010",
+  "history_period_nav_2010": "2010-2015",
+  "history_period_nav_2016": "2016-2022"
+});
+Object.assign(translations.en, {
+  "history_page_title": "STADA - Company history",
+  "history_hero_eyebrow": "STADA 1895-2022",
+  "history_hero_heading": "Company history",
+  "history_hero_lead": "For more than 130 years, STADA has evolved from a union of forward-looking pharmacists into an international pharmaceutical group while keeping its focus on quality, access, and care for people's health.",
+  "history_hero_timeline_cta": "View timeline",
+  "history_hero_source_cta": "STADA source",
+  "history_hero_visual_label": "Historic STADA pharmacy display",
+  "history_hero_badge_value": "130+",
+  "history_hero_badge_label": "years of quality",
+  "history_summary_label": "Key STADA milestones",
+  "history_summary_1895_year": "1895",
+  "history_summary_1895_title": "Pharmacy roots",
+  "history_summary_1895_text": "Pharmacists join forces to produce medicines to shared standards, in consistent packaging, and at a uniform price.",
+  "history_summary_1975_year": "1975",
+  "history_summary_1975_title": "Turn toward generics",
+  "history_summary_1975_text": "STADA expands its product line with generics and lays the foundation for future international growth.",
+  "history_summary_1997_year": "1997",
+  "history_summary_1997_title": "Stock-market debut",
+  "history_summary_1997_text": "STADA shares are admitted to official trading on the Frankfurt and Duesseldorf stock exchanges for the first time.",
+  "history_summary_2022_year": "2022",
+  "history_summary_2022_title": "Sustainable growth",
+  "history_summary_2022_text": "The company expands production, its specialty business, and biosimilars, and publishes its first global sustainability report.",
+  "history_periods_label": "History periods",
+  "history_timeline_eyebrow": "Journey through time",
+  "history_timeline_heading": "STADA through the generations",
+  "history_timeline_intro": "This timeline is based on materials from the global STADA website and adapted for the STADA Kazakhstan page.",
+  "history_period_1895_range": "1895-1933",
+  "history_period_1895_title": "The birth of a shared-standard idea",
+  "history_period_1895_text": "Pharmacists unite to achieve more together: medicines are produced according to the same rules, packaged consistently, and sold at a uniform price.",
+  "history_period_1933_range": "1933-1948",
+  "history_period_1933_title": "STADA as an associative mark",
+  "history_period_1933_text": "After the Second World War, STADA becomes an associative trademark and the business restarts through two cooperative structures, North and South.",
+  "history_period_1948_range": "1948-1961",
+  "history_period_1948_title": "Transition to a manufacturing company",
+  "history_period_1948_text": "Two post-war cooperatives merge, and the Bad Vilbel/Dortelweil site becomes the foundation for future industrial growth.",
+  "history_period_1961_range": "1961-1975",
+  "history_period_1961_title": "Foundation of a modern industrial company",
+  "history_period_1961_text": "STADA begins wholesaling its own medicines, changes its legal form, and maintains close ties with pharmacists.",
+  "history_period_1975_range": "1975-1993",
+  "history_period_1975_title": "Generics and the first international steps",
+  "history_period_1975_text": "The decision to develop generics becomes pivotal: the company restructures, grows rapidly, and enters foreign markets.",
+  "history_period_1993_range": "1993-2000",
+  "history_period_1993_title": "A global player and stock-market story",
+  "history_period_1993_text": "By its 100th anniversary, the business is growing actively, STADA is among the top 10 German companies in its sector by sales, and international expansion continues.",
+  "history_period_2000_range": "2000-2005",
+  "history_period_2000_title": "Indexes, biogenerics, and Russia",
+  "history_period_2000_text": "STADA enters the MDAX and Euro Stoxx 600, begins developing biogenerics, and strengthens its international presence, including a strategic entry into Russia.",
+  "history_period_2005_range": "2005-2010",
+  "history_period_2005_title": "Hemofarm, biosimilars, and efficiency",
+  "history_period_2005_text": "The company acquires strategically important Hemofarm, launches the group's first biosimilar, and places its first corporate bond.",
+  "history_period_2010_range": "2010-2015",
+  "history_period_2010_title": "Growth of the branded portfolio",
+  "history_period_2010_text": "The company actively acquires branded products, completes its efficiency program ahead of schedule, and buys the British OTC manufacturer Thornton & Ross.",
+  "history_period_2016_range": "2016-2022",
+  "history_period_2016_title": "A new growth culture and specialty focus",
+  "history_period_2016_text": "STADA strengthens international branded products, biosimilars, its specialty business, and sustainable development.",
+  "history_event_1895_year": "1895",
+  "history_event_1895_title": "The beginning of STADA history",
+  "history_event_1895_text": "March 14, 1895 is considered the starting point of STADA: pharmacists in Berlin, Dresden, Wuerzburg, Darmstadt, and other cities begin jointly producing medicines.",
+  "history_event_1903_year": "1903",
+  "history_event_1903_title": "Regulation of pharmacy medicines",
+  "history_event_1903_text": "The German Pharmacists Association sets rules for independent production of pharmaceutical specialties, from release and labeling to packaging and price.",
+  "history_event_1908_year": "1908",
+  "history_event_1908_title": "A dedicated association company",
+  "history_event_1908_text": "A dedicated company of the German Pharmacists Association is created, allowing members to produce medicines according to identical requirements.",
+  "history_event_1933_year": "1933",
+  "history_event_1933_title": "A new organizational form",
+  "history_event_1933_text": "After the association becomes the professional community St.d.A, the dedicated company becomes the department for proprietary medicines of the German Pharmacists Association.",
+  "history_event_1935_year": "1935",
+  "history_event_1935_title": "The STADA brand appears",
+  "history_event_1935_text": "The abbreviation St.d.A becomes the registered STADA mark and a common name for pharmacy medicines produced according to standard formulas.",
+  "history_event_1938_year": "1938",
+  "history_event_1938_title": "Branch in Munich",
+  "history_event_1938_text": "STADA opens a branch in Munich. After the bombings of 1944, offices move to Halle, but operations cease by the end of the war.",
+  "history_event_1948_year": "1948",
+  "history_event_1948_title": "Post-war restart",
+  "history_event_1948_text": "STADA is re-established in the former Federal Republic of Germany as two cooperatives: STADA North in Essen and STADA South in Tuebingen, focused on self-care products.",
+  "history_event_1954_year": "1954",
+  "history_event_1954_title": "One company",
+  "history_event_1954_text": "STADA North and STADA South merge into Stada, Standardpraeparate Deutscher Apotheken eGmbH; the company moves to Frankfurt am Main and the STADA trademark is registered.",
+  "history_event_1957_year": "1957",
+  "history_event_1957_title": "Bad Vilbel site",
+  "history_event_1957_text": "The company acquires premises near Frankfurt, where a modern pharmaceutical production base gradually takes shape.",
+  "history_event_1961_year": "1961",
+  "history_event_1961_title": "Centralized production",
+  "history_event_1961_text": "The representative assembly decides that STADA medicines may be produced not only in pharmacies but also centrally in Dortelweil.",
+  "history_event_1970_year": "1970",
+  "history_event_1970_title": "Move to a stock corporation model",
+  "history_event_1970_text": "The cooperative becomes a corporation to attract more capital and grow sustainably; at this stage, shares are available only to pharmacists.",
+  "history_event_1971_year": "1971",
+  "history_event_1971_title": "New group companies",
+  "history_event_1971_text": "NIDDAPHARM GmbH and STADA-CHEMIE GmbH are established, and STADA also acquires UZARA-Werk GmbH.",
+  "history_event_1975_year": "1975",
+  "history_event_1975_title": "STADAPHARM and generics",
+  "history_event_1975_text": "STADA expands its range with generics, establishes STADAPHARM GmbH, obtains its first licenses, and Nifedipin STADA becomes one successful product.",
+  "history_event_1986_year": "1986",
+  "history_event_1986_title": "First foreign investments",
+  "history_event_1986_text": "With the acquisition of Swiss company Helvepharm AG, STADA goes abroad for the first time. STADA GmbH Austria, Eurogenerics SA in Belgium, and Centrafarm BV in the Netherlands follow later.",
+  "history_event_1992_year": "1992",
+  "history_event_1992_title": "Start in Asia",
+  "history_event_1992_text": "STADA begins activity in Asia through STADA Pharmaceuticals (Asia) Ltd. in Hong Kong.",
+  "history_event_1993_year": "1993",
+  "history_event_1993_title": "Shares for non-pharmacists",
+  "history_event_1993_text": "For the first time, STADA shareholders may include not only pharmacists and company employees but also other investors.",
+  "history_event_1995_year": "1995",
+  "history_event_1995_title": "Holding structure",
+  "history_event_1995_text": "STADA is reorganized into a mid-sized holding company in Bad Vilbel; STADAPharm GmbH and STADA OTC Arzneimittel GmbH take over key marketing for prescription and OTC medicines.",
+  "history_event_1996_year": "1996",
+  "history_event_1996_title": "ALIUD and new markets",
+  "history_event_1996_text": "STADA acquires ALIUD PHARMA GmbH as a second German generic line and expands into France and the Czech Republic.",
+  "history_event_1997_year": "1997",
+  "history_event_1997_title": "IPO",
+  "history_event_1997_text": "On October 29, STADA shares are admitted to official trading on the Frankfurt and Duesseldorf stock exchanges for the first time.",
+  "history_event_1998_year": "1998",
+  "history_event_1998_title": "Portfolio expansion",
+  "history_event_1998_text": "The IPO with registered shares is completed, and STADA acquires assets in Denmark, Onkologika, and a package of Fresenius prescription brands.",
+  "history_event_1999_year": "1999",
+  "history_event_1999_title": "Thailand, Spain, Italy",
+  "history_event_1999_text": "International development accelerates with the launch of STADA Asiatic Co. Inc. in Bangkok, investments in Ciclum Farma in Spain, and EG S.p.A in Italy.",
+  "history_event_2000_year": "2000",
+  "history_event_2000_title": "Ireland and share split",
+  "history_event_2000_text": "STADA buys Clonmel Healthcare Ltd., a leader in the Irish generics market, and carries out a 1:10 split of ordinary and preferred shares.",
+  "history_event_2001_year": "2001",
+  "history_event_2001_title": "Biogenerics and MDAX",
+  "history_event_2001_text": "Biogeneric development begins, the Asian business expands, revenue passes EUR 500 million, preferred shares are converted into ordinary shares, and STADA is included in the MDAX.",
+  "history_event_2002_year": "2002",
+  "history_event_2002_title": "United States, Spain, and EuroSTOXX 600",
+  "history_event_2002_text": "The company enters the United States through STADA Inc., strengthens positions in Spain and Italy, buys local brands, and is included in the EuroSTOXX 600 index.",
+  "history_event_2003_year": "2003",
+  "history_event_2003_title": "New assets and an educational initiative",
+  "history_event_2003_text": "STADA invests in New Pharmajani in Italy, announces a health management professorship with Europa Fachhochschule Fresenius, acquires Schein Pharmaceuticals UK, and buys the redinomedica brand package.",
+  "history_event_2004_year": "2004",
+  "history_event_2004_title": "Nizhpharm",
+  "history_event_2004_text": "A de facto 1:1 share split is carried out, the branded portfolio in Italy is strengthened, and the purchase of around 97.5% of Nizhpharm becomes an important step in Russia.",
+  "history_event_2005_year": "2005",
+  "history_event_2005_title": "Portugal, China, and Mobilat",
+  "history_event_2005_text": "STADA acquires Ciclum Farma in Portugal, 58% of Beijing Center-Lab Pharmaceutical Company in China, and a package of 11 European brands, including Mobilat.",
+  "history_event_2006_year": "2006",
+  "history_event_2006_title": "Hemofarm",
+  "history_event_2006_text": "STADA exits the U.S. business and acquires Serbian Hemofarm A.D. in Vrsac.",
+  "history_event_2007_year": "2007",
+  "history_event_2007_title": "MAKIZ and Forum Bioscience",
+  "history_event_2007_text": "STADA strengthens its presence in Russia through MAKIZ Group and acquires the British company Forum Bioscience Holdings Ltd.",
+  "history_event_2008_year": "2008",
+  "history_event_2008_title": "The group's first biosimilar",
+  "history_event_2008_text": "German cell pharm introduces STADA's first biosimilar for treating anemia in chronic kidney failure and chemotherapy; in Germany the product is sold as Silapo.",
+  "history_event_2010_year": "2010",
+  "history_event_2010_title": "First corporate bond",
+  "history_event_2010_text": "STADA successfully places its first corporate bond and launches the STADA efficiency program build the future.",
+  "history_event_2011_year": "2011",
+  "history_event_2011_title": "Cetraben and partnership with Gedeon Richter",
+  "history_event_2011_text": "STADA acquires Cetraben, begins developing two biosimilars with Gedeon Richter, and buys the Gruenenthal portfolio for Eastern Europe and the Middle East.",
+  "history_event_2012_year": "2012",
+  "history_event_2012_title": "Spirig and Australia",
+  "history_event_2012_text": "The Gruenenthal portfolio is bought for EU markets in Central Europe, Swiss Spirig Pharma AG is acquired, a subsidiary is created in Australia, and individual production sites are sold as part of the efficiency program.",
+  "history_event_2013_year": "2013",
+  "history_event_2013_title": "STADA diagnostics and Thornton & Ross",
+  "history_event_2013_text": "STADA enters personalized therapy, introduces a 2D barcode in Germany, acquires Thornton & Ross, creates an IT shared service center in Serbia, licenses Grastofil, expands in Myanmar, and places a second corporate bond.",
+  "history_event_2014_year": "2014",
+  "history_event_2014_title": "EUR 2 billion in sales",
+  "history_event_2014_text": "A logistics center opens in Dubai, STADA exceeds EUR 2 billion in sales for the first time, acquires Aqualor for Russia, and gains Flexitol rights for the United Kingdom and Ireland.",
+  "history_event_2015_year": "2015",
+  "history_event_2015_title": "120th anniversary",
+  "history_event_2015_text": "STADA marks 120 years, expands STADA Diagnostik with a rapid Ebola test, licenses Pegfilgrastim for Europe, acquires SCIOTEC and Argentina's Laboratorio Vannier, and strengthens aesthetics through cooperation with CROMA-PHARMA.",
+  "history_event_2016_year": "2016",
+  "history_event_2016_title": "Focus on branded products",
+  "history_event_2016_text": "Focused internationalization of successful branded products begins.",
+  "history_event_2017_year": "2017",
+  "history_event_2017_title": "Bain Capital and Cinven",
+  "history_event_2017_text": "A voluntary public takeover offer by Bain Capital and Cinven is completed successfully, with ownership reaching approximately 65%.",
+  "history_event_2018_year": "2018",
+  "history_event_2018_title": "Ladival, Nizoral, and a new CEO",
+  "history_event_2018_text": "STADA regains rights to Ladival, acquires EMEA rights to Nizoral, becomes majority shareholder of BIOCEUTICALS, and Peter Goldschmidt becomes CEO and launches a corporate culture process; delisting is announced.",
+  "history_event_2019_year": "2019",
+  "history_event_2019_title": "Strong portfolio and One STADA values",
+  "history_event_2019_text": "The company acquires GSK's OTC portfolio, launches Movymia and Bortezomib STADA, begins Nizoral sales in EMEA, buys Walmark, invests in Takeda's OTC portfolio in Russia/CIS, partners with Alvotech, and acquires Biopharma Ukraine.",
+  "history_event_2020_year": "2020",
+  "history_event_2020_title": "Alvotech and Lobsor",
+  "history_event_2020_text": "STADA enters a strategic partnership with Alvotech for seven biosimilars in Europe and acquires Lobsor Pharmaceuticals together with rights to a Parkinson's disease medicine.",
+  "history_event_2021_year": "2021",
+  "history_event_2021_title": "Sanofi, Calliditas, and biosimilars",
+  "history_event_2021_text": "A new product with modern pump technology is launched for late-stage Parkinson's disease, the oncology biosimilar bevacizumab is introduced, 16 Sanofi consumer healthcare brands are acquired, and a partnership with Calliditas Therapeutics is formed for IgA nephropathy in Europe.",
+  "history_event_2022_year": "2022",
+  "history_event_2022_title": "Production, specialty, and sustainability",
+  "history_event_2022_text": "STADA expands its production network with a facility worth more than EUR 50 million in Romania, launches Kinpeygo, introduces a high-concentration adalimumab biosimilar in Europe, publishes its first global Sustainability Report, and enters the top 10% of the most sustainable pharmaceutical companies.",
+  "history_period_nav_1895": "1895-1933",
+  "history_period_nav_1933": "1933-1948",
+  "history_period_nav_1948": "1948-1961",
+  "history_period_nav_1961": "1961-1975",
+  "history_period_nav_1975": "1975-1993",
+  "history_period_nav_1993": "1993-2000",
+  "history_period_nav_2000": "2000-2005",
+  "history_period_nav_2005": "2005-2010",
+  "history_period_nav_2010": "2010-2015",
+  "history_period_nav_2016": "2016-2022"
+});
+Object.assign(translations.kz, {
+  "history_page_title": "STADA - Компания тарихы",
+  "history_hero_eyebrow": "STADA 1895-2022",
+  "history_hero_heading": "Компания тарихы",
+  "history_hero_lead": "130 жылдан астам уақыт бойы STADA алдыңғы қатарлы фармацевтердің бірлестігінен халықаралық фармацевтикалық топқа дейін дамып, сапаға, қолжетімділікке және адамдардың денсаулығына қамқорлыққа назарын сақтап келеді.",
+  "history_hero_timeline_cta": "Хронологияны көру",
+  "history_hero_source_cta": "STADA дереккөзі",
+  "history_hero_visual_label": "STADA дәріханасының тарихи көрінісі",
+  "history_hero_badge_value": "130+",
+  "history_hero_badge_label": "сапа жылы",
+  "history_summary_label": "STADA негізгі кезеңдері",
+  "history_summary_1895_year": "1895",
+  "history_summary_1895_title": "Дәріханалық бастаулар",
+  "history_summary_1895_text": "Фармацевтер дәрілерді ортақ стандартпен, бірдей қаптамада және бірыңғай бағамен шығару үшін бірігеді.",
+  "history_summary_1975_year": "1975",
+  "history_summary_1975_title": "Генериктерге бетбұрыс",
+  "history_summary_1975_text": "STADA өнім желісін генериктермен кеңейтіп, болашақ халықаралық өсудің негізін қалайды.",
+  "history_summary_1997_year": "1997",
+  "history_summary_1997_title": "Биржаға шығу",
+  "history_summary_1997_text": "STADA акциялары алғаш рет Франкфурт және Дюссельдорф биржаларындағы ресми саудаға жіберіледі.",
+  "history_summary_2022_year": "2022",
+  "history_summary_2022_title": "Тұрақты өсу",
+  "history_summary_2022_text": "Компания өндірісті, specialty бағытын және биосимилярларды кеңейтіп, тұрақты даму туралы алғашқы жаһандық есебін жариялайды.",
+  "history_periods_label": "Тарих кезеңдері",
+  "history_timeline_eyebrow": "Уақыт белестері",
+  "history_timeline_heading": "STADA ұрпақтар арқылы",
+  "history_timeline_intro": "Бұл хронология STADA жаһандық сайтының материалдарына негізделіп, STADA Kazakhstan бетіне бейімделген.",
+  "history_period_1895_range": "1895-1933",
+  "history_period_1895_title": "Бірыңғай стандарт идеясының тууы",
+  "history_period_1895_text": "Фармацевтер бірге көбірек нәтижеге жету үшін бірігеді: дәрілер ортақ ережемен шығарылады, бірдей қапталады және бірыңғай бағамен сатылады.",
+  "history_period_1933_range": "1933-1948",
+  "history_period_1933_title": "STADA ассоциациялық белгі ретінде",
+  "history_period_1933_text": "Екінші дүниежүзілік соғыстан кейін STADA ассоциациялық сауда белгісіне айналып, бизнес Солтүстік және Оңтүстік деп аталатын екі кооперативтік құрылым арқылы қайта іске қосылады.",
+  "history_period_1948_range": "1948-1961",
+  "history_period_1948_title": "Өндірістік компанияға көшу",
+  "history_period_1948_text": "Соғыстан кейінгі екі кооператив бірігіп, Бад-Фильбель/Дортельвайль алаңы болашақ өнеркәсіптік өсудің негізіне айналады.",
+  "history_period_1961_range": "1961-1975",
+  "history_period_1961_title": "Қазіргі индустриялық компанияның негізі",
+  "history_period_1961_text": "STADA өз дәрілерін көтерме сатуды бастайды, құқықтық нысанын өзгертеді және фармацевтермен тығыз байланысты сақтайды.",
+  "history_period_1975_range": "1975-1993",
+  "history_period_1975_title": "Генериктер және алғашқы халықаралық қадамдар",
+  "history_period_1975_text": "Генериктерді дамыту шешімі шешуші кезеңге айналады: компания қайта құрылып, жылдам өседі және шетел нарықтарына шығады.",
+  "history_period_1993_range": "1993-2000",
+  "history_period_1993_title": "Жаһандық ойыншы және биржалық тарих",
+  "history_period_1993_text": "100 жылдығына қарай бизнес белсенді өсіп, STADA сатылым көлемі бойынша Германия саласындағы үздік 10 компания қатарына кіреді және халықаралық кеңеюін жалғастырады.",
+  "history_period_2000_range": "2000-2005",
+  "history_period_2000_title": "Индекстер, биогенериктер және Ресей",
+  "history_period_2000_text": "STADA MDAX және Euro Stoxx 600 индекстеріне кіреді, биогенериктерді әзірлеуді бастайды және халықаралық қатысуын, оның ішінде Ресей нарығына стратегиялық кіруін күшейтеді.",
+  "history_period_2005_range": "2005-2010",
+  "history_period_2005_title": "Hemofarm, биосимилярлар және тиімділік",
+  "history_period_2005_text": "Компания стратегиялық маңызды Hemofarm активін сатып алады, топтың алғашқы биосимилярын іске қосады және алғашқы корпоративтік bond орналастырады.",
+  "history_period_2010_range": "2010-2015",
+  "history_period_2010_title": "Брендтік портфельдің өсуі",
+  "history_period_2010_text": "Компания брендтік өнімдерді белсенді сатып алып, тиімділік бағдарламасын мерзімінен бұрын аяқтайды және британдық OTC өндірушісі Thornton & Ross компаниясын сатып алады.",
+  "history_period_2016_range": "2016-2022",
+  "history_period_2016_title": "Өсудің жаңа мәдениеті және specialty бағыты",
+  "history_period_2016_text": "STADA халықаралық брендтік өнімдерді, биосимилярларды, specialty бағытын және тұрақты дамуды күшейтеді.",
+  "history_event_1895_year": "1895",
+  "history_event_1895_title": "STADA тарихының басталуы",
+  "history_event_1895_text": "1895 жылғы 14 наурыз STADA-ның бастау нүктесі деп есептеледі: Берлин, Дрезден, Вюрцбург, Дармштадт және басқа қалалардағы фармацевтер дәрілерді бірлесіп өндіре бастайды.",
+  "history_event_1903_year": "1903",
+  "history_event_1903_title": "Дәріханалық дәрілерді реттеу",
+  "history_event_1903_text": "Неміс фармацевтер қауымдастығы фармацевтикалық арнайы өнімдерді өз бетінше өндіру ережелерін белгілейді: шығарудан және таңбалаудан бастап қаптама мен бағаға дейін.",
+  "history_event_1908_year": "1908",
+  "history_event_1908_title": "Қауымдастықтың арнайы компаниясы",
+  "history_event_1908_text": "Неміс фармацевтер қауымдастығының арнайы компаниясы құрылып, қатысушыларға дәрілерді бірдей талаптар бойынша шығаруға мүмкіндік береді.",
+  "history_event_1933_year": "1933",
+  "history_event_1933_title": "Жаңа ұйымдастырушылық нысан",
+  "history_event_1933_text": "Қауымдастық St.d.A кәсіби қоғамдастығына өткеннен кейін арнайы компания Неміс фармацевтер қауымдастығының меншікті дәрілер бөліміне айналады.",
+  "history_event_1935_year": "1935",
+  "history_event_1935_title": "STADA белгісінің пайда болуы",
+  "history_event_1935_text": "St.d.A қысқартуы тіркелген STADA белгісіне айналып, стандартты формулалар бойынша шығарылатын дәріханалық дәрілердің ортақ атауы болады.",
+  "history_event_1938_year": "1938",
+  "history_event_1938_title": "Мюнхендегі филиал",
+  "history_event_1938_text": "STADA Мюнхенде филиал ашады. 1944 жылғы бомбалаудан кейін кеңселер Галле қаласына көшіріледі, бірақ соғыс соңына қарай жұмыс тоқтайды.",
+  "history_event_1948_year": "1948",
+  "history_event_1948_title": "Соғыстан кейінгі қайта іске қосу",
+  "history_event_1948_text": "STADA бұрынғы ГФР аумағында екі кооператив ретінде қайта құрылады: Эссендегі STADA North және Тюбингендегі STADA South, негізгі назар өзін-өзі емдеу өнімдеріне аударылады.",
+  "history_event_1954_year": "1954",
+  "history_event_1954_title": "Біріккен компания",
+  "history_event_1954_text": "STADA North және STADA South Stada, Standardpräparate Deutscher Apotheken eGmbH компаниясына бірігеді, компания Франкфурт-на-Майнға көшеді, ал STADA тауар белгісі тіркеледі.",
+  "history_event_1957_year": "1957",
+  "history_event_1957_title": "Бад-Фильбель алаңы",
+  "history_event_1957_text": "Компания Франкфурт маңындағы үй-жайларды сатып алады, онда біртіндеп заманауи фармацевтикалық өндірістік база қалыптасады.",
+  "history_event_1961_year": "1961",
+  "history_event_1961_title": "Орталықтандырылған өндіріс",
+  "history_event_1961_text": "Өкілдер жиналысы STADA дәрілерін тек дәріханаларда ғана емес, Дортельвайльде орталықтандырылған түрде де өндіруге болады деп шешеді.",
+  "history_event_1970_year": "1970",
+  "history_event_1970_title": "Акционерлік модельге көшу",
+  "history_event_1970_text": "Кооператив көбірек капитал тарту және тұрақты даму үшін корпорацияға айналады; бұл кезеңде акциялар тек фармацевтерге қолжетімді болады.",
+  "history_event_1971_year": "1971",
+  "history_event_1971_title": "Топтың жаңа компаниялары",
+  "history_event_1971_text": "NIDDAPHARM GmbH және STADA-CHEMIE GmbH құрылады, сондай-ақ STADA UZARA-Werk GmbH компаниясын сатып алады.",
+  "history_event_1975_year": "1975",
+  "history_event_1975_title": "STADAPHARM және генериктер",
+  "history_event_1975_text": "STADA ассортиментін генериктермен кеңейтіп, STADAPHARM GmbH құрады, алғашқы лицензияларды алады; табысты өнімдердің бірі Nifedipin STADA болады.",
+  "history_event_1986_year": "1986",
+  "history_event_1986_title": "Алғашқы шетелдік инвестициялар",
+  "history_event_1986_text": "Швейцариялық Helvepharm AG компаниясын сатып алу арқылы STADA алғаш рет шетелге шығады. Кейін Австриядағы STADA GmbH, Бельгиядағы Eurogenerics SA және Нидерландтағы Centrafarm BV пайда болады.",
+  "history_event_1992_year": "1992",
+  "history_event_1992_title": "Азиядағы бастау",
+  "history_event_1992_text": "STADA Азиядағы қызметін Гонконгтағы STADA Pharmaceuticals (Asia) Ltd. арқылы бастайды.",
+  "history_event_1993_year": "1993",
+  "history_event_1993_title": "Фармацевт емес акционерлер",
+  "history_event_1993_text": "Алғаш рет STADA акционерлері тек фармацевтер мен компания қызметкерлері ғана емес, басқа инвесторлар да бола алады.",
+  "history_event_1995_year": "1995",
+  "history_event_1995_title": "Холдингтік құрылым",
+  "history_event_1995_text": "STADA Бад-Фильбельдегі орта холдинг болып қайта ұйымдастырылады; STADAPharm GmbH және STADA OTC Arzneimittel GmbH рецептілік және OTC дәрілер маркетингінің негізгі бөлігін өзіне алады.",
+  "history_event_1996_year": "1996",
+  "history_event_1996_title": "ALIUD және жаңа нарықтар",
+  "history_event_1996_text": "STADA ALIUD PHARMA GmbH компаниясын екінші неміс генерик желісі ретінде сатып алып, Франция мен Чехияға кеңейеді.",
+  "history_event_1997_year": "1997",
+  "history_event_1997_title": "IPO",
+  "history_event_1997_text": "29 қазанда STADA акциялары алғаш рет Франкфурт және Дюссельдорф қор биржаларындағы ресми саудаға жіберіледі.",
+  "history_event_1998_year": "1998",
+  "history_event_1998_title": "Портфельді кеңейту",
+  "history_event_1998_text": "Атаулы акциялармен IPO аяқталады, STADA Даниядағы активтерді, Onkologika компаниясын және Fresenius рецептілік брендтер пакетін сатып алады.",
+  "history_event_1999_year": "1999",
+  "history_event_1999_title": "Таиланд, Испания, Италия",
+  "history_event_1999_text": "Халықаралық даму жеделдейді: Бангкокта STADA Asiatic Co. Inc. іске қосылады, Испаниядағы Ciclum Farma және Италиядағы EG S.p.A компанияларына инвестиция салынады.",
+  "history_event_2000_year": "2000",
+  "history_event_2000_title": "Ирландия және акцияларды бөлу",
+  "history_event_2000_text": "STADA Ирландия генериктер нарығының көшбасшысы Clonmel Healthcare Ltd. компаниясын сатып алып, жай және артықшылықты акцияларды 1:10 қатынасында бөледі.",
+  "history_event_2001_year": "2001",
+  "history_event_2001_title": "Биогенериктер және MDAX",
+  "history_event_2001_text": "Биогенериктерді әзірлеу басталады, Азия бизнесі кеңейеді, түсім 500 млн евро межесінен асады, артықшылықты акциялар жай акцияларға айырбасталады, STADA MDAX құрамына кіреді.",
+  "history_event_2002_year": "2002",
+  "history_event_2002_title": "АҚШ, Испания және EuroSTOXX 600",
+  "history_event_2002_text": "Компания STADA Inc. арқылы АҚШ нарығына шығады, Испания мен Италиядағы позициясын күшейтеді, жергілікті брендтерді сатып алады және EuroSTOXX 600 индексіне кіреді.",
+  "history_event_2003_year": "2003",
+  "history_event_2003_title": "Жаңа активтер және білім беру бастамасы",
+  "history_event_2003_text": "STADA Италиядағы New Pharmajani компаниясына инвестиция салады, Europa Fachhochschule Fresenius-пен бірге health management профессорлық кафедрасын жариялайды, Schein Pharmaceuticals UK және redinomedica брендтер пакетін сатып алады.",
+  "history_event_2004_year": "2004",
+  "history_event_2004_title": "Nizhpharm",
+  "history_event_2004_text": "Акциялардың 1:1 нақты бөлінуі жүргізіледі, Италиядағы брендтік портфель күшейеді, ал Nizhpharm компаниясының шамамен 97,5% үлесін сатып алу Ресейдегі маңызды қадам болады.",
+  "history_event_2005_year": "2005",
+  "history_event_2005_title": "Португалия, Қытай және Mobilat",
+  "history_event_2005_text": "STADA Португалиядағы Ciclum Farma, Қытайдағы Beijing Center-Lab Pharmaceutical Company компаниясының 58% үлесін және Mobilat қоса алғанда 11 еуропалық бренд пакетін сатып алады.",
+  "history_event_2006_year": "2006",
+  "history_event_2006_title": "Hemofarm",
+  "history_event_2006_text": "STADA АҚШ-тағы бизнестен шығып, Вршацтағы сербиялық Hemofarm A.D. компаниясын сатып алады.",
+  "history_event_2007_year": "2007",
+  "history_event_2007_title": "MAKIZ және Forum Bioscience",
+  "history_event_2007_text": "STADA MAKIZ Group арқылы Ресейдегі қатысуын күшейтіп, британдық Forum Bioscience Holdings Ltd. компаниясын сатып алады.",
+  "history_event_2008_year": "2008",
+  "history_event_2008_title": "Топтың алғашқы биосимиляры",
+  "history_event_2008_text": "Неміс cell pharm компаниясы созылмалы бүйрек жеткіліксіздігі және химиотерапия кезіндегі анемияны емдеуге арналған STADA-ның алғашқы биосимилярын ұсынады; Германияда препарат Silapo атауымен сатылады.",
+  "history_event_2010_year": "2010",
+  "history_event_2010_title": "Алғашқы корпоративтік bond",
+  "history_event_2010_text": "STADA алғашқы корпоративтік bond сәтті орналастырып, STADA - build the future тиімділік бағдарламасын іске қосады.",
+  "history_event_2011_year": "2011",
+  "history_event_2011_title": "Cetraben және Gedeon Richter серіктестігі",
+  "history_event_2011_text": "STADA Cetraben сатып алады, Gedeon Richter-пен екі биосимиляр әзірлеуді бастайды және Шығыс Еуропа мен Таяу Шығысқа арналған Grünenthal портфелін сатып алады.",
+  "history_event_2012_year": "2012",
+  "history_event_2012_title": "Spirig және Австралия",
+  "history_event_2012_text": "Орталық Еуропадағы ЕО нарықтары үшін Grünenthal портфелі сатып алынады, швейцариялық Spirig Pharma AG алынады, Австралияда еншілес компания құрылады, ал тиімділік бағдарламасы аясында жекелеген өндірістік алаңдар сатылады.",
+  "history_event_2013_year": "2013",
+  "history_event_2013_title": "STADA diagnostics және Thornton & Ross",
+  "history_event_2013_text": "STADA дербестендірілген терапияға кіреді, Германияда алғаш болып 2D-штрихкод енгізеді, Thornton & Ross компаниясын сатып алады, Сербияда IT shared service center құрады, Grastofil лицензиялайды, Мьянмада кеңейеді және екінші corporate bond орналастырады.",
+  "history_event_2014_year": "2014",
+  "history_event_2014_title": "2 млрд евро сатылым",
+  "history_event_2014_text": "Дубайда логистикалық орталық ашылады, STADA алғаш рет 2 млрд евро сатылым межесінен асады, Ресей үшін Aqualor және Ұлыбритания мен Ирландия үшін Flexitol құқықтарын сатып алады.",
+  "history_event_2015_year": "2015",
+  "history_event_2015_title": "120 жылдық",
+  "history_event_2015_text": "STADA 120 жылдығын атап өтеді, STADA Diagnostik бағытын Ebola-ға арналған жедел тестпен кеңейтеді, Еуропа үшін Pegfilgrastim лицензиялайды, SCIOTEC пен аргентиналық Laboratorio Vannier компаниясын сатып алады, ал CROMA-PHARMA-пен ынтымақтастық aesthetics бағытын күшейтеді.",
+  "history_event_2016_year": "2016",
+  "history_event_2016_title": "Брендтік өнімдерге назар",
+  "history_event_2016_text": "Табысты Branded Products өнімдерін мақсатты халықаралық дамыту басталады.",
+  "history_event_2017_year": "2017",
+  "history_event_2017_title": "Bain Capital және Cinven",
+  "history_event_2017_text": "Bain Capital және Cinven тарапынан ерікті жария сатып алу ұсынысы сәтті өтеді; иелік үлесі шамамен 65%-ға жетеді.",
+  "history_event_2018_year": "2018",
+  "history_event_2018_title": "Ladival, Nizoral және жаңа CEO",
+  "history_event_2018_text": "STADA Ladival құқықтарын қайтарады, Nizoral бойынша EMEA құқықтарын сатып алады, BIOCEUTICALS компаниясының мажоритарлық акционері болады, Peter Goldschmidt CEO болып, корпоративтік мәдениет процесін іске қосады; делистинг жарияланады.",
+  "history_event_2019_year": "2019",
+  "history_event_2019_title": "Күшті портфель және One STADA құндылықтары",
+  "history_event_2019_text": "Компания GSK-ның OTC портфелін сатып алады, Movymia және Bortezomib STADA өнімдерін іске қосады, EMEA аймағында Nizoral сатылымын бастайды, Walmark сатып алады, Ресей/ТМД бойынша Takeda OTC портфеліне инвестиция салады, Alvotech-пен серіктестік жасайды және Biopharma Ukraine бизнесін сатып алады.",
+  "history_event_2020_year": "2020",
+  "history_event_2020_title": "Alvotech және Lobsor",
+  "history_event_2020_text": "STADA Еуропаға арналған жеті биосимиляр бойынша Alvotech-пен стратегиялық серіктестік жасайды және Паркинсон ауруына арналған препарат құқықтарымен бірге Lobsor Pharmaceuticals компаниясын сатып алады.",
+  "history_event_2021_year": "2021",
+  "history_event_2021_title": "Sanofi, Calliditas және биосимилярлар",
+  "history_event_2021_text": "Паркинсон ауруының кеш сатысына арналған заманауи помпалық технологиясы бар жаңа өнім, oncology-биосимиляр bevacizumab іске қосылады, Sanofi компаниясының 16 consumer healthcare бренді сатып алынады, ал Calliditas Therapeutics-пен Еуропадағы IgA-нефропатия бойынша серіктестік жасалады.",
+  "history_event_2022_year": "2022",
+  "history_event_2022_title": "Өндіріс, specialty және тұрақтылық",
+  "history_event_2022_text": "STADA Румыниядағы құны 50 млн евродан асатын нысан арқылы өндірістік желісін кеңейтеді, Kinpeygo іске қосады, Еуропада жоғары концентрациялы adalimumab biosimilar шығарады, алғашқы жаһандық Sustainability Report жариялайды және ең тұрақты фармкомпаниялардың үздік 10% қатарына кіреді.",
+  "history_period_nav_1895": "1895-1933",
+  "history_period_nav_1933": "1933-1948",
+  "history_period_nav_1948": "1948-1961",
+  "history_period_nav_1961": "1961-1975",
+  "history_period_nav_1975": "1975-1993",
+  "history_period_nav_1993": "1993-2000",
+  "history_period_nav_2000": "2000-2005",
+  "history_period_nav_2005": "2005-2010",
+  "history_period_nav_2010": "2010-2015",
+  "history_period_nav_2016": "2016-2022"
+});
+
 // Current language state
 let currentLang = 'ru';
 
 const productFallbacks = {
+  en: {
+    products_category_allergy: 'Allergy',
+    products_category_urology: 'Urology',
+    product_aqualor: {
+      name: 'Aqualor',
+      title: 'Aqualor',
+      desc: 'Aqualor is a seawater-based nasal care product for rinsing and hygiene according to the instructions.',
+      kicker: 'Seawater nasal care',
+      badges: ['Seawater', 'Nasal care', 'Use as directed'],
+      facts: ['Seawater', 'Nasal care', 'Instructions']
+    },
+    product_aqualor_baby: {
+      name: 'Aqualor Baby',
+      title: 'Aqualor Baby',
+      desc: 'Aqualor Baby is a seawater-based product for gentle nasal care in children according to the instructions.',
+      kicker: 'Gentle care for children',
+      badges: ['For children', 'Seawater', 'Gentle format'],
+      facts: ['Seawater', 'Baby format', 'Use as directed']
+    },
+    product_aqualor_forte: {
+      name: 'Aqualor Active Forte',
+      title: 'Aqualor Active Forte',
+      desc: 'Aqualor Active Forte is a seawater-based nasal product for intensive rinsing and care according to the instructions.',
+      kicker: 'Intensive nasal care',
+      badges: ['Seawater', 'Forte format', 'Use as directed'],
+      facts: ['Forte', 'Seawater', 'Instructions']
+    },
+    product_aqualor_gorlo: {
+      name: 'Aqualor Throat',
+      title: 'Aqualor Throat spray',
+      desc: 'Aqualor Throat is a seawater-based throat spray for local care according to the instructions.',
+      kicker: 'Throat care spray',
+      badges: ['Throat spray', 'Seawater', 'Use as directed'],
+      facts: ['Spray', 'Throat care', 'Instructions']
+    },
+    product_aqualor_soft: {
+      name: 'Aqualor Soft',
+      title: 'Aqualor Soft',
+      desc: 'Aqualor Soft is a gentle seawater-based nasal product for rinsing and hygiene according to the instructions.',
+      kicker: 'Soft nasal care',
+      badges: ['Soft format', 'Seawater', 'Use as directed'],
+      facts: ['Soft', 'Seawater', 'Instructions']
+    },
+    product_aqualor_soft_mini: {
+      name: 'Aqualor Soft mini',
+      title: 'Aqualor Soft mini',
+      desc: 'Aqualor Soft mini is a compact seawater-based nasal product for rinsing and hygiene according to the instructions.',
+      kicker: 'Compact nasal care',
+      badges: ['Mini format', 'Seawater', 'Use as directed'],
+      facts: ['Mini', 'Seawater', 'Instructions']
+    },
+    product_cardiomagnil: {
+      name: 'Cardiomagnyl',
+      title: 'Cardiomagnyl',
+      desc: 'Cardiomagnyl is an acetylsalicylic acid product with magnesium hydroxide, used according to a healthcare professional recommendation and the instructions.',
+      kicker: 'Cardiology',
+      badges: ['Acetylsalicylic acid', 'Cardiology', 'Use as directed'],
+      facts: ['150 mg', 'Tablets', 'Instructions']
+    },
+    product_coldrex: {
+      name: 'Coldrex',
+      title: 'Coldrex',
+      desc: 'Coldrex is a cold and flu symptom relief product for use according to the instructions.',
+      kicker: 'Cold and flu relief',
+      badges: ['Cold season', 'Symptom relief', 'Use as directed'],
+      facts: ['Cold relief', 'Hot drink', 'Instructions']
+    },
+    product_edarbi_klo: {
+      name: 'Edarbi Clo',
+      title: 'Edarbi Clo',
+      desc: 'Edarbi Clo is a prescription antihypertensive medicine containing azilsartan medoxomil and chlorthalidone.',
+      kicker: 'Blood pressure control',
+      badges: ['Prescription medicine', 'Azilsartan', 'Chlorthalidone'],
+      facts: ['Azilsartan', 'Chlorthalidone', 'Tablets']
+    },
+    product_enterogermina: {
+      name: 'Enterogermina',
+      title: 'Enterogermina',
+      desc: 'Enterogermina is a probiotic with Bacillus clausii spores for microflora support according to the instructions.',
+      kicker: 'Probiotic for microflora',
+      badges: ['Bacillus clausii', '10 vials', 'Liquid format'],
+      facts: ['Bacillus clausii', '10 vials', '5 ml']
+    },
+    product_enterogermina_capsules: {
+      name: 'Enterogermina capsules',
+      title: 'Enterogermina capsules',
+      desc: 'Enterogermina capsules are a probiotic format with Bacillus clausii spores for use according to the instructions.',
+      kicker: 'Probiotic in capsules',
+      badges: ['Bacillus clausii', '12 capsules', 'Capsule format'],
+      facts: ['Bacillus clausii', '12 capsules', '6+']
+    },
+    product_enterogermina_forte: {
+      name: 'Enterogermina Forte',
+      title: 'Enterogermina Forte',
+      desc: 'Enterogermina Forte is an enhanced probiotic suspension format with Bacillus clausii spores for use according to the instructions.',
+      kicker: 'Enhanced probiotic format',
+      badges: ['Bacillus clausii', 'Once daily', '10 vials'],
+      facts: ['Bacillus clausii', 'Once daily', '10 vials']
+    },
+    product_essentiale: {
+      name: 'Essentiale',
+      title: 'Essentiale',
+      desc: 'Essentiale is a liver health product used according to the instructions and healthcare professional recommendations.',
+      kicker: 'Liver support',
+      badges: ['Essential phospholipids', 'Liver health', 'Use as directed'],
+      facts: ['Phospholipids', 'Capsules', 'Instructions']
+    },
+    product_magneb6kids: {
+      name: 'Magne B6 Kids',
+      title: 'Magne B6 Kids',
+      desc: 'Magne B6 Kids is a chewable product with magnesium and vitamin B6 for children according to the instructions.',
+      kicker: 'Magnesium and vitamin B6',
+      badges: ['For children', 'Magnesium', 'Vitamin B6'],
+      facts: ['Magnesium', 'Vitamin B6', 'Chewable tablets']
+    },
+    product_noshpa: {
+      name: 'NO-SPA',
+      title: 'NO-SPA',
+      desc: 'NO-SPA contains drotaverine hydrochloride and is used for relief of smooth muscle spasms according to the instructions.',
+      kicker: 'Antispasmodic',
+      badges: ['Drotaverine', '40 mg', 'Use as directed'],
+      facts: ['40 mg', 'Tablets', 'Instructions']
+    },
+    product_noshpa_forte: {
+      name: 'NO-SPA Forte',
+      title: 'NO-SPA Forte',
+      desc: 'NO-SPA Forte contains drotaverine hydrochloride 80 mg and is used for relief of smooth muscle spasms according to the instructions.',
+      kicker: 'Antispasmodic 80 mg',
+      badges: ['Drotaverine', '80 mg', 'Use as directed'],
+      facts: ['80 mg', 'Tablets', 'Instructions']
+    },
+    product_sinulan_duo: {
+      name: 'Sinulan Duo',
+      title: 'Sinulan Duo',
+      desc: 'Sinulan Duo combines plant extracts for respiratory comfort during cold season according to the instructions.',
+      kicker: 'Respiratory comfort',
+      badges: ['Plant extracts', 'Breathing support', 'Use as directed'],
+      facts: ['Plant extracts', 'Respiratory care', 'Instructions']
+    },
+    product_snup: {
+      name: 'SNUP',
+      title: 'SNUP',
+      desc: 'SNUP is a dosed nasal spray with xylometazoline and seawater for nasal congestion relief according to the instructions.',
+      kicker: 'Nasal spray',
+      badges: ['Xylometazoline', 'Seawater', 'Dosed spray'],
+      facts: ['Xylometazoline', 'Seawater', 'Spray']
+    },
+    product_vitaprost: {
+      name: 'Vitaprost',
+      title: 'Vitaprost tablets',
+      desc: 'Vitaprost is a urology product used according to the instructions and healthcare professional recommendations.',
+      kicker: 'Urology',
+      badges: ['Tablets', 'Urology', 'Use as directed'],
+      facts: ['20 mg', '20 tablets', '18+']
+    },
+    product_vitrum_energy: {
+      name: 'Vitrum Energy',
+      title: 'Vitrum Energy',
+      desc: 'Vitrum Energy is an effervescent vitamin and mineral complex for daily energy and wellbeing support according to the instructions.',
+      kicker: 'Energy and tone',
+      badges: ['For adults 18+', 'Vitamins and minerals', 'Effervescent format'],
+      facts: ['12 vitamins', '8 minerals', '20 tablets']
+    },
+    product_vitrum_fizzy: {
+      name: 'Vitrum Immunaktiv effervescent tablets',
+      title: 'Vitrum Immunaktiv effervescent tablets',
+      desc: 'Vitrum Immunaktiv effervescent tablets are a vitamin and mineral complex for adult immune support according to the instructions.',
+      kicker: 'Immune support',
+      badges: ['For adults 18+', 'Vitamins and minerals', 'Effervescent format'],
+      facts: ['Vitamins', 'Minerals', '20 tablets']
+    },
+    product_vitrum_immunaktiv: {
+      name: 'Vitrum Immunaktiv',
+      title: 'Vitrum Immunaktiv',
+      desc: 'Vitrum Immunaktiv is a vitamin and mineral complex for daily immune support according to the instructions.',
+      kicker: 'Daily immune support',
+      badges: ['Vitamins', 'Minerals', 'Immune support'],
+      facts: ['Vitamins', 'Minerals', '60 tablets']
+    },
+    product_vitrum_magneb6: {
+      name: 'Vitrum Magnesium B6',
+      title: 'Vitrum Magnesium B6',
+      desc: 'Vitrum Magnesium B6 combines magnesium and vitamin B6 for nervous system and energy metabolism support according to the instructions.',
+      kicker: 'Magnesium and vitamin B6',
+      badges: ['For adults', 'Magnesium + B6', '60 tablets'],
+      facts: ['Magnesium', 'Vitamin B6', '60 tablets']
+    },
+    product_vitrum_syrop: {
+      name: 'Vitrum Kids Proimmun',
+      title: 'Vitrum Kids Proimmun',
+      desc: 'Vitrum Kids Proimmun is a children vitamin product for daily immune support according to the instructions.',
+      kicker: 'Children immune support',
+      badges: ['For children', 'Immune support', 'Syrup format'],
+      facts: ['Vitamins', 'Beta-glucan', 'Children format']
+    },
+    product_vitrum_vitaminc: {
+      name: 'Vitrum Vitamin C 900 mg',
+      title: 'Vitrum Vitamin C 900 mg',
+      desc: 'Vitrum Vitamin C 900 mg is an effervescent vitamin C product for immune support according to the instructions.',
+      kicker: 'Vitamin C',
+      badges: ['900 mg', 'Immune support', 'Effervescent format'],
+      facts: ['900 mg', 'Vitamin C', '20 tablets']
+    },
+    product_zodak: {
+      name: 'Zodak',
+      title: 'Zodak tablets',
+      desc: 'Zodak is an antihistamine with cetirizine for relief of allergy symptoms according to the instructions.',
+      kicker: 'Antihistamine',
+      badges: ['Cetirizine', '10 mg', 'Once daily'],
+      facts: ['10 mg', '30 tablets', '6+']
+    },
+    product_zodak_drops: {
+      name: 'Zodak drops',
+      title: 'Zodak drops',
+      desc: 'Zodak drops contain cetirizine for allergy symptom relief in adults and children according to the instructions.',
+      kicker: 'Antihistamine drops',
+      badges: ['Cetirizine', 'Drops', 'For children'],
+      facts: ['10 mg/ml', '20 ml', 'Drops']
+    }
+  },
   ru: {
     products_category_allergy: 'Аллергия',
     products_category_urology: 'Урология',
@@ -2739,12 +3724,237 @@ const productCopyOverrides = {
 
 Object.assign(productFallbacks.ru, productCopyOverrides.ru);
 Object.assign(productFallbacks.kz, productCopyOverrides.kz);
+Object.assign(productFallbacks.en, productCopyOverrides.en || {});
+
+function getEnglishProductFallback(key, prefix, data, suffix) {
+  const facts = data.facts || [];
+  const badges = data.badges || facts;
+  const firstFact = facts[0] || data.name;
+  const secondFact = facts[1] || data.name;
+  const thirdFact = facts[2] || data.name;
+  const firstBadge = badges[0] || firstFact;
+  const secondBadge = badges[1] || secondFact;
+  const thirdBadge = badges[2] || thirdFact;
+  const cardText = (title) => `${title} is highlighted as a practical product detail. Always follow the instructions before use.`;
+  const formulaText = (title) => `${title} is part of the product profile and should be checked against the official instructions.`;
+
+  const suffixMap = {
+    name: data.name,
+    page_title: data.title,
+    page_desc: data.desc,
+    kicker: data.kicker,
+    buy_intro: `Find ${data.name} through STADA pharmacy partners in Kazakhstan.`,
+    badge_adults: firstBadge,
+    badge_active: firstBadge,
+    badge_age: thirdBadge,
+    badge_antistress: secondBadge,
+    badge_beta: thirdBadge,
+    badge_b6: secondBadge,
+    badge_capsules: thirdBadge,
+    badge_course: thirdBadge,
+    badge_daily: thirdBadge,
+    badge_drotaverine: firstBadge,
+    badge_formula: secondBadge,
+    badge_format: thirdBadge,
+    badge_from_birth: firstBadge,
+    badge_immune: secondBadge,
+    badge_liquid: thirdBadge,
+    badge_magnesium: firstBadge,
+    badge_pack: thirdBadge,
+    badge_seawater: firstBadge,
+    badge_spores: firstBadge,
+    badge_spray: thirdBadge,
+    badge_strength: firstBadge,
+    badge_volume: thirdBadge,
+    metric_age: thirdFact,
+    metric_beta: thirdFact,
+    metric_b6: secondFact,
+    metric_count: thirdFact,
+    metric_daily: thirdFact,
+    metric_format: thirdFact,
+    metric_magnesium: firstFact,
+    metric_minerals: secondFact,
+    metric_pack: thirdFact,
+    metric_seawater: firstFact,
+    metric_spores: firstFact,
+    metric_strength: firstFact,
+    metric_vitamin: firstFact,
+    metric_vitamins: firstFact,
+    metric_volume: thirdFact,
+    overview_label: 'Product overview',
+    overview_heading: `${data.name}: key product details`,
+    overview_intro: data.desc,
+    formula_label: 'Formula',
+    formula_heading: `Formula and format of ${data.name}`,
+    formula_intro: 'The cards highlight the main components, format, and responsible-use details for this product.',
+    usage_label: 'When to use',
+    usage_heading: `${data.name} use according to the instructions`,
+    note_title: 'Important',
+    note_text: 'Read the instructions before use and consult a healthcare professional when needed.',
+    card_vitamins_title: firstFact,
+    card_vitamins_text: cardText(firstFact),
+    card_minerals_title: secondFact,
+    card_minerals_text: cardText(secondFact),
+    card_beta_title: thirdFact,
+    card_beta_text: cardText(thirdFact),
+    card_adults_title: 'Responsible use',
+    card_adults_text: 'Use the product according to the instructions and recommendations from a specialist.',
+    card_vitamin_title: firstFact,
+    card_vitamin_text: cardText(firstFact),
+    card_age_title: thirdFact,
+    card_age_text: 'Age limits and use conditions should be checked in the official instructions.',
+    card_volume_title: thirdFact,
+    card_volume_text: cardText(thirdFact),
+    card_magnesium_title: firstFact,
+    card_magnesium_text: cardText(firstFact),
+    card_b6_title: secondFact,
+    card_b6_text: cardText(secondFact),
+    card_format_title: thirdFact,
+    card_format_text: cardText(thirdFact),
+    card_antistress_title: 'Daily support',
+    card_antistress_text: 'The format is designed for responsible everyday use according to the instructions.',
+    card_action_title: 'Active component',
+    card_action_text: cardText(firstFact),
+    card_daily_title: 'Convenient use',
+    card_daily_text: 'The format can be included in a routine according to the official instructions.',
+    card_strength_title: firstFact,
+    card_strength_text: cardText(firstFact),
+    card_pack_title: thirdFact,
+    card_pack_text: cardText(thirdFact),
+    card_active_title: 'Active component',
+    card_active_text: cardText(firstFact),
+    card_storage_title: 'Storage',
+    card_storage_text: 'Store the product according to the instructions on the package.',
+    card_bacillus_title: firstFact,
+    card_bacillus_text: cardText(firstFact),
+    card_spores_title: firstFact,
+    card_spores_text: cardText(firstFact),
+    card_capsules_title: thirdFact,
+    card_capsules_text: cardText(thirdFact),
+    card_instruction_title: 'According to instructions',
+    card_instruction_text: 'Check the official instructions for dosing, limitations, and use conditions.',
+    card_seawater_title: firstFact,
+    card_seawater_text: cardText(firstFact),
+    formula_vitamins_title: firstFact,
+    formula_vitamins_text: formulaText(firstFact),
+    formula_minerals_title: secondFact,
+    formula_minerals_text: formulaText(secondFact),
+    formula_beta_title: thirdFact,
+    formula_beta_text: formulaText(thirdFact),
+    formula_extracts_title: firstFact,
+    formula_extracts_text: formulaText(firstFact),
+    formula_vitamin_title: firstFact,
+    formula_vitamin_text: formulaText(firstFact),
+    formula_magnesium_title: firstFact,
+    formula_magnesium_text: formulaText(firstFact),
+    formula_b6_title: secondFact,
+    formula_b6_text: formulaText(secondFact),
+    formula_format_title: thirdFact,
+    formula_format_text: formulaText(thirdFact),
+    formula_active_title: 'Active component',
+    formula_active_text: formulaText(firstFact),
+    formula_symptoms_title: 'Symptoms',
+    formula_symptoms_text: `${data.name} is used for the relevant symptoms according to the instructions.`,
+    formula_age_title: 'Age guidance',
+    formula_age_text: 'Check age-related instructions before use.',
+    formula_seawater_title: firstFact,
+    formula_seawater_text: formulaText(firstFact),
+    formula_salt_title: secondFact,
+    formula_salt_text: formulaText(secondFact),
+    formula_volume_title: thirdFact,
+    formula_volume_text: formulaText(thirdFact),
+    formula_drotaverine_title: firstFact,
+    formula_drotaverine_text: formulaText(firstFact),
+    formula_spores_title: firstFact,
+    formula_spores_text: formulaText(firstFact),
+    formula_bacillus_title: firstFact,
+    formula_bacillus_text: formulaText(firstFact),
+    formula_pack_title: thirdFact,
+    formula_pack_text: formulaText(thirdFact),
+    usage_season_title: 'During periods of increased demand',
+    usage_season_text: 'Use as part of responsible daily care according to the instructions.',
+    usage_recovery_title: 'During recovery',
+    usage_recovery_text: 'May be relevant when restoring everyday wellbeing according to the instructions.',
+    usage_daily_title: 'Daily routine',
+    usage_daily_text: 'Designed for use according to the official instructions.',
+    usage_stress_title: 'During increased workload',
+    usage_stress_text: 'Supports routine care according to the instructions.',
+    usage_sleep_title: 'Routine support',
+    usage_sleep_text: 'The product profile should be checked against the instructions before use.',
+    usage_seasonal_title: 'Seasonal symptoms',
+    usage_seasonal_text: 'Used for seasonal symptoms according to the instructions.',
+    usage_yearround_title: 'Year-round symptoms',
+    usage_yearround_text: 'Can be used for relevant symptoms according to the instructions.',
+    usage_skin_title: 'Skin symptoms',
+    usage_skin_text: 'Used for relevant skin symptoms according to the instructions.',
+    usage_rhinitis_title: 'Allergic rhinitis',
+    usage_rhinitis_text: 'Helps relieve nasal allergy symptoms according to the instructions.',
+    usage_conjunctivitis_title: 'Allergic conjunctivitis',
+    usage_conjunctivitis_text: 'Helps relieve eye allergy symptoms according to the instructions.',
+    usage_prostatitis_title: 'Urology use',
+    usage_prostatitis_text: 'Use is determined by the instructions and a healthcare professional recommendation.',
+    usage_bph_title: 'Urology conditions',
+    usage_bph_text: 'Use only according to the instructions and specialist recommendation.',
+    usage_surgery_title: 'After procedures',
+    usage_surgery_text: 'The need for use is determined by a healthcare professional.',
+    usage_microflora_title: 'Microflora balance',
+    usage_microflora_text: 'Relevant for microflora support according to the instructions.',
+    usage_antibiotic_title: 'After antibiotics',
+    usage_antibiotic_text: 'May be relevant for microflora support during or after antibacterial therapy according to specialist advice.',
+    usage_family_title: 'For the family',
+    usage_family_text: 'Use according to age guidance and instructions.',
+    usage_format_title: 'When format matters',
+    usage_format_text: 'The format is designed for convenient use according to the instructions.',
+    usage_daily_care_title: 'Daily care',
+    usage_daily_care_text: 'Use as part of routine care according to the instructions.',
+    usage_hygiene_title: 'Hygiene',
+    usage_hygiene_text: 'Use according to the instructions for hygiene and care.',
+    usage_doctor_title: 'Responsible care',
+    usage_doctor_text: 'If symptoms are unclear or persistent, consult a specialist.'
+  };
+
+  if (suffixMap[suffix]) return suffixMap[suffix];
+  const benefitMatch = suffix.match(/^benefit(\d+)$/);
+  if (benefitMatch) {
+    const benefits = [
+      `${data.name} has a clear product profile for responsible use according to the instructions.`,
+      `${firstFact} is highlighted as one of the key product facts.`,
+      `${secondFact} supports the product format and positioning.`,
+      `${thirdFact} helps patients understand the format before purchase.`,
+      `Information is presented in a calm medical tone without replacing professional advice.`,
+      `The page links quickly to pharmacy partners and product availability.`
+    ];
+    return benefits[Number(benefitMatch[1]) - 1] || '';
+  }
+  if (suffix.startsWith('badge_')) {
+    if (suffix.includes('salt') || suffix.includes('seawater')) return firstFact;
+    if (suffix.includes('component') || suffix.includes('asa') || suffix.includes('phospholipids')) return firstFact;
+    if (suffix.includes('liver') || suffix.includes('pressure') || suffix.includes('breathing')) return secondBadge;
+    if (suffix.includes('combo') || suffix.includes('plant')) return secondBadge;
+    if (suffix.includes('chewable') || suffix.includes('spasm') || suffix.includes('strong')) return thirdBadge;
+    return firstBadge;
+  }
+  if (suffix.startsWith('metric_')) {
+    if (suffix.includes('component') || suffix.includes('dose') || suffix.includes('concentration')) return firstFact;
+    if (suffix.includes('mechanism') || suffix.includes('actions') || suffix.includes('complex')) return secondFact;
+    if (suffix.includes('tablets') || suffix.includes('minutes') || suffix.includes('hours') || suffix.includes('doses')) return thirdFact;
+    return firstFact;
+  }
+  if (suffix.endsWith('_text')) return 'Information is provided for orientation; check the instructions before use.';
+  if (suffix.endsWith('_title')) return data.name;
+  return '';
+}
 
 function getProductFallback(lang, key) {
   const dictionary = productFallbacks[lang] || productFallbacks.ru;
   if (dictionary[key]) return dictionary[key];
 
-  const prefixes = Object.keys(productFallbacks.ru)
+  const prefixSource = {
+    ...productFallbacks.ru,
+    ...productFallbacks.en,
+    ...dictionary
+  };
+  const prefixes = Object.keys(prefixSource)
     .filter(item => item.startsWith('product_'))
     .sort((a, b) => b.length - a.length);
   const prefix = prefixes.find(item => key === `${item}_name` || key.startsWith(`${item}_`));
@@ -2752,6 +3962,7 @@ function getProductFallback(lang, key) {
 
   const data = dictionary[prefix] || productFallbacks.ru[prefix];
   const suffix = key.slice(prefix.length + 1);
+  if (lang === 'en') return getEnglishProductFallback(key, prefix, data, suffix);
   if (data.copy && data.copy[suffix]) return data.copy[suffix];
   const facts = data.facts || [];
   const firstFact = facts[0] || data.name;
@@ -2857,7 +4068,10 @@ function getProductFallback(lang, key) {
   };
 
   if (suffixMap[suffix]) return suffixMap[suffix];
-  if (suffix.startsWith('benefit')) return '';
+  if (suffix.startsWith('benefit')) {
+    if (lang === 'kz') return `${data.name} туралы ақпарат нұсқаулыққа сәйкес жауапты қолдануға арналған.`;
+    return `${data.name}: информация представлена для ответственного применения согласно инструкции.`;
+  }
   if (suffix.endsWith('_text')) return 'Информация представлена для ознакомления; перед применением сверяйтесь с инструкцией.';
   if (suffix.endsWith('_title')) return data.name;
   return '';
@@ -2865,6 +4079,7 @@ function getProductFallback(lang, key) {
 
 // Helper to update all elements with data-i18n-key
 function updateLanguage(lang) {
+  if (!translations[lang]) lang = 'ru';
   currentLang = lang;
   // Persist the selected language so that navigation between pages retains the user’s choice
   try {
@@ -2876,7 +4091,7 @@ function updateLanguage(lang) {
   const elements = document.querySelectorAll('[data-i18n-key]');
   elements.forEach(el => {
     const key = el.getAttribute('data-i18n-key');
-    const translation = translations[lang][key] || getProductFallback(lang, key);
+    const translation = translations[lang]?.[key] || getProductFallback(lang, key);
     if (translation) {
       el.textContent = translation;
       el.hidden = false;
@@ -2884,6 +4099,18 @@ function updateLanguage(lang) {
       el.textContent = '';
       el.hidden = true;
     }
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder-key]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder-key');
+    const translation = translations[lang]?.[key] || getProductFallback(lang, key);
+    if (translation) el.setAttribute('placeholder', translation);
+  });
+
+  document.querySelectorAll('[data-i18n-aria-label-key]').forEach(el => {
+    const key = el.getAttribute('data-i18n-aria-label-key');
+    const translation = translations[lang]?.[key] || getProductFallback(lang, key);
+    if (translation) el.setAttribute('aria-label', translation);
   });
   // Highlight the active language option in the custom toggle.  Each
   // language button is annotated with a `data-lang` attribute; we
@@ -2913,8 +4140,16 @@ function updateLanguage(lang) {
   // Update back-to-top button label if it exists
   const backToTop = document.getElementById('backToTop');
   if (backToTop) {
-    backToTop.setAttribute('aria-label', lang === 'ru' ? 'Вернуться наверх' : 'Жоғарыға қайту');
+    const backToTopLabels = {
+      en: 'Back to top',
+      ru: 'Вернуться наверх',
+      kz: 'Жоғарыға қайту'
+    };
+    backToTop.setAttribute('aria-label', backToTopLabels[lang] || backToTopLabels.ru);
   }
+
+  updateDocumentTitle(lang);
+  document.dispatchEvent(new CustomEvent('stada:languagechange', { detail: { lang } }));
 
   // Reveal hero overlays after text has been populated.  Without this
   // call the overlays remain hidden (opacity 0) to prevent a flash of
@@ -2929,7 +4164,45 @@ function updateLanguage(lang) {
 
 // Toggle languages on button click
 function toggleLanguage() {
-  updateLanguage(currentLang === 'ru' ? 'kz' : 'ru');
+  const languageOrder = ['en', 'ru', 'kz'];
+  const currentIndex = languageOrder.indexOf(currentLang);
+  updateLanguage(languageOrder[(currentIndex + 1) % languageOrder.length]);
+}
+
+function updateDocumentTitle(lang) {
+  const explicitTitle = document.querySelector('title[data-i18n-key]');
+  if (explicitTitle) {
+    const titleKey = explicitTitle.getAttribute('data-i18n-key');
+    const title = translations[lang]?.[titleKey] || getProductFallback(lang, titleKey);
+    if (title) {
+      explicitTitle.textContent = title;
+      return;
+    }
+  }
+
+  const productHeading = document.querySelector('.product-detail-page h1[data-i18n-key]');
+  if (productHeading?.textContent.trim()) {
+    document.title = `STADA - ${productHeading.textContent.trim()}`;
+    return;
+  }
+
+  const pageTitleMap = [
+    ['worldwide-page', 'worldwide_page_title'],
+    ['products-page', 'products_heading'],
+    ['history-page', 'nav_history']
+  ];
+  const bodyClass = document.body?.classList;
+  const matched = pageTitleMap.find(([className]) => bodyClass?.contains(className));
+  if (matched) {
+    const title = translations[lang]?.[matched[1]] || getProductFallback(lang, matched[1]);
+    if (title) {
+      document.title = matched[1] === 'worldwide_page_title' ? title : `STADA - ${title}`;
+      return;
+    }
+  }
+
+  const homeTitle = translations[lang]?.nav_about;
+  if (homeTitle) document.title = `STADA - ${homeTitle}`;
 }
 
 // Mobile menu toggle
@@ -3504,6 +4777,64 @@ function initProductsScrollReveal() {
     ['.catalog-card', 'home-reveal--scale'],
     ['.catalog-partners__copy', 'home-reveal--left'],
     ['.catalog-partner', 'home-reveal--scale'],
+    ['.site-footer .footer-brand', 'home-reveal--left'],
+    ['.site-footer .footer-nav__group', 'home-reveal'],
+    ['.site-footer .footer-warning', 'home-reveal--scale']
+  ];
+
+  const revealItems = [];
+  revealGroups.forEach(([selector, variant]) => {
+    document.querySelectorAll(selector).forEach((item, index) => {
+      if (item.classList.contains('home-reveal')) return;
+      item.classList.add('home-reveal', variant);
+      item.style.setProperty('--home-reveal-delay', `${Math.min(index, 6) * 65}ms`);
+      revealItems.push(item);
+    });
+  });
+
+  if (!revealItems.length) return;
+
+  const showPassedItems = () => {
+    revealItems.forEach(item => {
+      if (item.classList.contains('is-visible')) return;
+      if (item.getBoundingClientRect().top < window.innerHeight * 0.92) {
+        item.classList.add('is-visible');
+      }
+    });
+  };
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || typeof IntersectionObserver === 'undefined') {
+    revealItems.forEach(item => item.classList.add('is-visible'));
+    return;
+  }
+
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      revealObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
+
+  revealItems.forEach(item => revealObserver.observe(item));
+  showPassedItems();
+  window.addEventListener('scroll', showPassedItems, { passive: true });
+  window.addEventListener('resize', showPassedItems);
+}
+
+function initHistoryScrollReveal() {
+  const page = document.querySelector('.history-page');
+  if (!page) return;
+
+  const revealGroups = [
+    ['.history-hero__content', 'home-reveal--left'],
+    ['.history-hero__visual', 'home-reveal--right'],
+    ['.history-summary-card', 'home-reveal--scale'],
+    ['.history-periods__inner', 'home-reveal'],
+    ['.history-section-heading', 'home-reveal'],
+    ['.history-period__header', 'home-reveal--left'],
+    ['.history-event', 'home-reveal--scale'],
     ['.site-footer .footer-brand', 'home-reveal--left'],
     ['.site-footer .footer-nav__group', 'home-reveal'],
     ['.site-footer .footer-warning', 'home-reveal--scale']
@@ -4746,7 +6077,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // a language and it is stored in localStorage, respect that choice.
   try {
     const savedLang = localStorage.getItem('stada-lang');
-    if (savedLang === 'ru' || savedLang === 'kz') {
+    if (savedLang === 'en' || savedLang === 'ru' || savedLang === 'kz') {
       currentLang = savedLang;
     }
   } catch (e) {
@@ -4764,17 +6095,18 @@ document.addEventListener('DOMContentLoaded', () => {
   initProductsScrollReveal();
   initCounters();
   initHistoryTimelineMedia();
+  initHistoryScrollReveal();
   setYear();
   // Bind language switcher
   // Prefer the redesigned dual‑button toggle if present.  Each button
   // specifies its target language via the data‑lang attribute.  If
   // neither is found (e.g. on older pages) fall back to the single
   // toggle button and the toggleLanguage() helper.
-  const langRu = document.getElementById('lang-ru');
-  const langKz = document.getElementById('lang-kz');
-  if (langRu && langKz) {
-    langRu.addEventListener('click', () => updateLanguage('ru'));
-    langKz.addEventListener('click', () => updateLanguage('kz'));
+  const langOptions = document.querySelectorAll('.lang-toggle .lang-option[data-lang]');
+  if (langOptions.length) {
+    langOptions.forEach(option => {
+      option.addEventListener('click', () => updateLanguage(option.dataset.lang));
+    });
   } else {
     const langBtn = document.getElementById('langBtn');
     if (langBtn) langBtn.addEventListener('click', toggleLanguage);
